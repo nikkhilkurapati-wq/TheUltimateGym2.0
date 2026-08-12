@@ -1,0 +1,46 @@
+.insta-cta {
+  position: relative;
+  padding: 160px 0;
+  overflow: hidden;
+  border-top: 1px solid var(--steel-line);
+}
+
+.insta-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  filter: grayscale(0.3);
+}
+
+.insta-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 9, 8, 0.9), rgba(10, 9, 8, 0.75) 60%, rgba(10, 9, 8, 0.94));
+}
+
+.insta-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+.insta-content h2 {
+  margin: 4px 0 12px;
+}
+
+.insta-content .btn {
+  margin-top: 8px;
+}
+
+@media (max-width: 640px) {
+  .insta-cta {
+    padding: 110px 0;
+  }
+}

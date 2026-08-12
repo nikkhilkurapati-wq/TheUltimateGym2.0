@@ -1,0 +1,50 @@
+.contact {
+  position: relative;
+  padding: 200px 0 170px;
+  overflow: hidden;
+  border-top: 1px solid var(--steel-line);
+}
+
+.contact-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.contact-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 9, 8, 0.92), rgba(10, 9, 8, 0.6) 45%, rgba(10, 9, 8, 0.95));
+}
+
+.contact-content {
+  position: relative;
+  z-index: 1;
+}
+
+.contact-content h2 {
+  margin: 20px 0 44px;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .contact {
+    padding: 140px 0 110px;
+  }
+  .contact-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .contact-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
